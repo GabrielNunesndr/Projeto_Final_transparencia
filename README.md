@@ -1,4 +1,4 @@
-# Projeto Final - Análise de Dados de Transparência Pública
+# Projeto Final - Análise de Dados de Transparência Pública - Gabriel Nunes Da Rosa T1 
 
 # Sobre o projeto
 

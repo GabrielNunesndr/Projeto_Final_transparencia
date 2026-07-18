@@ -1,0 +1,7 @@
+pandas              # Manipulação e análise de dados
+psycopg2-binary     # Conexão com PostgreSQL
+gdown               # Download da base de dados
+
+# Apenas para a camada Gold (notebook):
+matplotlib==3.9.0         # graficos
+jupyter==1.0.0            # rodar o notebook 3_analise.ipynb
